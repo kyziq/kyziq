@@ -17,10 +17,10 @@ Founding Engineer at [LearnifAI](https://app.learnifai.my). Won TM's AI Elevate 
 ### Recent open source
 
 <!-- oss:start -->
+- [khrnchn/sedekah-je](https://github.com/khrnchn/sedekah-je/pull/597) · Replace Biome and unused ESLint with Oxlint and Oxfmt so Next.js and type-aware checks run · Dec 2026
 - [aymericzip/intlayer](https://github.com/aymericzip/intlayer/pull/534) · Fix errors in the TanStack Start guide · Nov 2026
 - [pingdotgg/t3code](https://github.com/pingdotgg/t3code/pull/21055) · Fall back to GitHub API for model prices · Oct 2026
 - [better-auth/better-auth](https://github.com/better-auth/better-auth/pull/10114) · Add missing `mode` config to Drizzle bigint codegen · Jun 2026
 - [heroui-inc/heroui-native](https://github.com/heroui-inc/heroui-native/pull/102) · Update theme documentation to match uniwind usage · Nov 2025
 - [haydenbleasel/ultracite](https://github.com/haydenbleasel/ultracite/pull/308) · Add Roo Code editor rules support · Oct 2025
-- [colinhacks/zod](https://github.com/colinhacks/zod/pull/4204) · Add Malay language · May 2025
 <!-- oss:end -->

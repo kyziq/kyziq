@@ -114,7 +114,7 @@ function stack(t) {
   // System sans fonts vary by OS, so rows wrap on an average glyph width; 0.5em runs slightly wide of Arial and SF.
   const toolWidth = (name) => name.length * TOOL_FONT * 0.5;
   const LINE_H = 21;
-  const LAYER_GAP = 13;
+  const LAYER_GAP = 5;
 
   let y = 20; // baseline of the current line
   const layers = LAYERS.map(([label, tools]) => {

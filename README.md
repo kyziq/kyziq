@@ -22,7 +22,7 @@ Founding Engineer at [Learnifai](https://learnifai.my), an AI workspace for Mala
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg">
-  <img alt="My stack, from UI to GPU. UI: React, TanStack Start, SvelteKit. API: TypeScript, Hono, FastAPI, OpenAPI. AI: Pydantic AI, LiteLLM, Langfuse. Data: PostgreSQL, pgvector, Qdrant, Redis. Ops: GitHub Actions, Kubernetes, Argo CD. Infra: OpenTofu, Ansible, Azure, GPU servers. Security: Entra ID, authentik, CodeQL, Trivy." src="assets/stack-light.svg" width="420">
+  <img alt="My stack, from UI to GPU. UI: React, TanStack Start, SvelteKit. API: TypeScript, Hono, FastAPI, OpenAPI. AI: Pydantic AI, LiteLLM, Langfuse. Data: PostgreSQL, pgvector, Qdrant, Redis. Ops: GitHub Actions, Kubernetes, Argo CD. Cloud: Azure, Cloudflare. Infra: OpenTofu, Ansible, GPU servers. Security: Entra ID, authentik, CodeQL, Trivy." src="assets/stack-light.svg" width="420">
 </picture>
 
 Started at 7 in my dad's cybercafe in Langkawi. By 12 I was scripting GTA SA-MP servers in Pawn.

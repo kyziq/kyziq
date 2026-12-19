@@ -1,5 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="340" height="244" viewBox="0 0 340 244" role="img" aria-labelledby="t">
-<title id="t">My stack, from UI to GPU. UI: React, TanStack Start, SvelteKit. API: TypeScript, Hono, FastAPI, OpenAPI. AI: Pydantic AI, LiteLLM, Langfuse. DATA: PostgreSQL, pgvector, Qdrant, Redis. OPS: GitHub Actions, Kubernetes, Argo CD. INFRA: OpenTofu, Ansible, Azure, GPU servers. SEC: Entra ID, authentik, CodeQL, Trivy.</title>
+<svg xmlns="http://www.w3.org/2000/svg" width="340" height="278" viewBox="0 0 340 278" role="img" aria-labelledby="t">
+<title id="t">My stack, from UI to GPU. UI: React, TanStack Start, SvelteKit. API: TypeScript, Hono, FastAPI, OpenAPI. AI: Pydantic AI, LiteLLM, Langfuse. DATA: PostgreSQL, pgvector, Qdrant, Redis. OPS: GitHub Actions, Kubernetes, Argo CD. CLOUD: Azure, Cloudflare. INFRA: OpenTofu, Ansible, GPU servers. SEC: Entra ID, authentik, CodeQL, Trivy.</title>
 <style>
 .label{font:400 12px ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;fill:#7d8590}
 .tool{font:400 14px ui-sans-serif,-apple-system,"Segoe UI",Helvetica,Arial,sans-serif;fill:#e6edf3}
@@ -7,16 +7,17 @@
 .node{fill:#3d444d;animation:pass 700ms cubic-bezier(0.23,1,0.32,1)}
 .trace{fill:#e2b714;animation:trace 850ms linear 5173ms both}
 @keyframes pass{from{fill:#e2b714}}
-@keyframes trace{to{transform:translateY(204px)}}
-@media (prefers-reduced-motion:reduce){.node{animation:none}.trace{animation:none;transform:translateY(204px)}}
+@keyframes trace{to{transform:translateY(238px)}}
+@media (prefers-reduced-motion:reduce){.node{animation:none}.trace{animation:none;transform:translateY(238px)}}
 </style>
-<line class="spine" x1="5" y1="15" x2="5" y2="219"/>
+<line class="spine" x1="5" y1="15" x2="5" y2="253"/>
 <circle class="node" cx="5" cy="15" r="3" style="animation-delay:5173ms"/><text class="label" x="20" y="20">ui</text><text class="tool" x="68" y="20"><tspan>React</tspan><tspan dx="14">TanStack Start</tspan><tspan dx="14">SvelteKit</tspan></text>
-<circle class="node" cx="5" cy="49" r="3" style="animation-delay:5315ms"/><text class="label" x="20" y="54">api</text><text class="tool" x="68" y="54"><tspan>TypeScript</tspan><tspan dx="14">Hono</tspan><tspan dx="14">FastAPI</tspan><tspan dx="14">OpenAPI</tspan></text>
-<circle class="node" cx="5" cy="83" r="3" style="animation-delay:5456ms"/><text class="label" x="20" y="88">ai</text><text class="tool" x="68" y="88"><tspan>Pydantic AI</tspan><tspan dx="14">LiteLLM</tspan><tspan dx="14">Langfuse</tspan></text>
-<circle class="node" cx="5" cy="117" r="3" style="animation-delay:5598ms"/><text class="label" x="20" y="122">data</text><text class="tool" x="68" y="122"><tspan>PostgreSQL</tspan><tspan dx="14">pgvector</tspan><tspan dx="14">Qdrant</tspan><tspan dx="14">Redis</tspan></text>
-<circle class="node" cx="5" cy="151" r="3" style="animation-delay:5740ms"/><text class="label" x="20" y="156">ops</text><text class="tool" x="68" y="156"><tspan>GitHub Actions</tspan><tspan dx="14">Kubernetes</tspan><tspan dx="14">Argo CD</tspan></text>
-<circle class="node" cx="5" cy="185" r="3" style="animation-delay:5881ms"/><text class="label" x="20" y="190">infra</text><text class="tool" x="68" y="190"><tspan>OpenTofu</tspan><tspan dx="14">Ansible</tspan><tspan dx="14">Azure</tspan><tspan dx="14">GPU servers</tspan></text>
-<circle class="node" cx="5" cy="219" r="3" style="animation-delay:6023ms"/><text class="label" x="20" y="224">sec</text><text class="tool" x="68" y="224"><tspan>Entra ID</tspan><tspan dx="14">authentik</tspan><tspan dx="14">CodeQL</tspan><tspan dx="14">Trivy</tspan></text>
+<circle class="node" cx="5" cy="49" r="3" style="animation-delay:5294ms"/><text class="label" x="20" y="54">api</text><text class="tool" x="68" y="54"><tspan>TypeScript</tspan><tspan dx="14">Hono</tspan><tspan dx="14">FastAPI</tspan><tspan dx="14">OpenAPI</tspan></text>
+<circle class="node" cx="5" cy="83" r="3" style="animation-delay:5416ms"/><text class="label" x="20" y="88">ai</text><text class="tool" x="68" y="88"><tspan>Pydantic AI</tspan><tspan dx="14">LiteLLM</tspan><tspan dx="14">Langfuse</tspan></text>
+<circle class="node" cx="5" cy="117" r="3" style="animation-delay:5537ms"/><text class="label" x="20" y="122">data</text><text class="tool" x="68" y="122"><tspan>PostgreSQL</tspan><tspan dx="14">pgvector</tspan><tspan dx="14">Qdrant</tspan><tspan dx="14">Redis</tspan></text>
+<circle class="node" cx="5" cy="151" r="3" style="animation-delay:5659ms"/><text class="label" x="20" y="156">ops</text><text class="tool" x="68" y="156"><tspan>GitHub Actions</tspan><tspan dx="14">Kubernetes</tspan><tspan dx="14">Argo CD</tspan></text>
+<circle class="node" cx="5" cy="185" r="3" style="animation-delay:5780ms"/><text class="label" x="20" y="190">cloud</text><text class="tool" x="68" y="190"><tspan>Azure</tspan><tspan dx="14">Cloudflare</tspan></text>
+<circle class="node" cx="5" cy="219" r="3" style="animation-delay:5902ms"/><text class="label" x="20" y="224">infra</text><text class="tool" x="68" y="224"><tspan>OpenTofu</tspan><tspan dx="14">Ansible</tspan><tspan dx="14">GPU servers</tspan></text>
+<circle class="node" cx="5" cy="253" r="3" style="animation-delay:6023ms"/><text class="label" x="20" y="258">sec</text><text class="tool" x="68" y="258"><tspan>Entra ID</tspan><tspan dx="14">authentik</tspan><tspan dx="14">CodeQL</tspan><tspan dx="14">Trivy</tspan></text>
 <circle class="trace" cx="5" cy="15" r="3"/>
 </svg>

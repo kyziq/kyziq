@@ -100,7 +100,8 @@ const LAYERS = [
   ["ai", ["Pydantic AI", "LiteLLM", "Langfuse"]],
   ["data", ["PostgreSQL", "pgvector", "Qdrant", "Redis"]],
   ["ops", ["GitHub Actions", "Kubernetes", "Argo CD"]],
-  ["infra", ["OpenTofu", "Ansible", "Azure", "GPU servers"]],
+  ["cloud", ["Azure", "Cloudflare"]],
+  ["infra", ["OpenTofu", "Ansible", "GPU servers"]],
   ["sec", ["Entra ID", "authentik", "CodeQL", "Trivy"]],
 ];
 

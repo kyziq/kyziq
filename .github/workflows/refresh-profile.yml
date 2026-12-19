@@ -2,7 +2,7 @@ name: Refresh profile
 
 on:
   schedule:
-    - cron: "0 16 * * 0" # Sundays, midnight in Kuala Lumpur
+    - cron: "0 16 * * 0" # Mondays, midnight in Kuala Lumpur
   workflow_dispatch:
 
 permissions:

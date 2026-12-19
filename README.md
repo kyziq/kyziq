@@ -5,22 +5,26 @@
   </picture>
 </a>
 
-Platform and Full-Stack Engineer at Telekom Malaysia's AI Centre of Excellence.<br>
-Founding Engineer at [LearnifAI](https://app.learnifai.my). Won TM's AI Elevate Hackathon (Advanced) with my team.
+AI Architecture Engineer at [Telekom Malaysia](https://www.tm.com.my).<br>
+Founding Engineer at [Learnifai](https://learnifai.my), an AI workspace for Malaysian teachers.
+
+### Upstream
+
+- The Malay locale in [Zod 4](https://github.com/colinhacks/zod/pull/4204)
+- A model-price fallback in [T3 Code](https://github.com/pingdotgg/t3code/pull/21055)
+- Second-largest contributor to [sedekah-je](https://github.com/khrnchn/sedekah-je), donation QR codes for Malaysian mosques
+
+<!-- oss:start -->
+<sub><a href="https://github.com/search?q=is%3Apr%20is%3Amerged%20is%3Apublic%20author%3Akyziq%20-user%3Akyziq%20-user%3Alearnifai&type=pullrequests">61 merged PRs</a> to 15 other people's repos.</sub>
+<!-- oss:end -->
 
 ### Stack
 
-<!-- stack:start -->
-<a href="https://www.typescriptlang.org" title="TypeScript"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack/typescript-dark.svg"><img src="assets/stack/typescript-light.svg" alt="TypeScript" title="TypeScript" width="26" height="26"></picture></a>&nbsp;&nbsp;&nbsp;<a href="https://www.python.org" title="Python"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack/python-dark.svg"><img src="assets/stack/python-light.svg" alt="Python" title="Python" width="26" height="26"></picture></a>&nbsp;&nbsp;&nbsp;<a href="https://react.dev" title="React"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack/react-dark.svg"><img src="assets/stack/react-light.svg" alt="React" title="React" width="26" height="26"></picture></a>&nbsp;&nbsp;&nbsp;<a href="https://tanstack.com" title="TanStack"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack/tanstack-dark.svg"><img src="assets/stack/tanstack-light.svg" alt="TanStack" title="TanStack" width="26" height="26"></picture></a>&nbsp;&nbsp;&nbsp;<a href="https://hono.dev" title="Hono"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack/hono-dark.svg"><img src="assets/stack/hono-light.svg" alt="Hono" title="Hono" width="26" height="26"></picture></a>&nbsp;&nbsp;&nbsp;<a href="https://fastapi.tiangolo.com" title="FastAPI"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack/fastapi-dark.svg"><img src="assets/stack/fastapi-light.svg" alt="FastAPI" title="FastAPI" width="26" height="26"></picture></a>&nbsp;&nbsp;&nbsp;<a href="https://www.postgresql.org" title="PostgreSQL"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack/postgresql-dark.svg"><img src="assets/stack/postgresql-light.svg" alt="PostgreSQL" title="PostgreSQL" width="26" height="26"></picture></a>&nbsp;&nbsp;&nbsp;<a href="https://www.docker.com" title="Docker"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack/docker-dark.svg"><img src="assets/stack/docker-light.svg" alt="Docker" title="Docker" width="26" height="26"></picture></a>&nbsp;&nbsp;&nbsp;<a href="https://kubernetes.io" title="Kubernetes"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack/kubernetes-dark.svg"><img src="assets/stack/kubernetes-light.svg" alt="Kubernetes" title="Kubernetes" width="26" height="26"></picture></a>&nbsp;&nbsp;&nbsp;<a href="https://www.ansible.com" title="Ansible"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack/ansible-dark.svg"><img src="assets/stack/ansible-light.svg" alt="Ansible" title="Ansible" width="26" height="26"></picture></a>
-<!-- stack:end -->
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg">
+  <img alt="My stack, from UI to GPU. UI: React, TanStack Start, SvelteKit. API: TypeScript, Hono, FastAPI, OpenAPI. AI: Pydantic AI, LiteLLM, Langfuse. Data: PostgreSQL, pgvector, Qdrant, Redis. Ops: GitHub Actions, Kubernetes, Argo CD. Infra: OpenTofu, Ansible, Azure, GPU servers. Security: Entra ID, authentik, CodeQL, Trivy." src="assets/stack-light.svg" width="420">
+</picture>
 
-### Recent open source
+Started at 7 in my dad's cybercafe in Langkawi. By 12 I was scripting GTA SA-MP servers in Pawn.
 
-<!-- oss:start -->
-- [khrnchn/sedekah-je](https://github.com/khrnchn/sedekah-je/pull/597) · Replace Biome and unused ESLint with Oxlint and Oxfmt so Next.js and type-aware checks run · Dec 2026
-- [aymericzip/intlayer](https://github.com/aymericzip/intlayer/pull/534) · Fix errors in the TanStack Start guide · Nov 2026
-- [pingdotgg/t3code](https://github.com/pingdotgg/t3code/pull/21055) · Fall back to GitHub API for model prices · Oct 2026
-- [better-auth/better-auth](https://github.com/better-auth/better-auth/pull/10114) · Add missing `mode` config to Drizzle bigint codegen · Jun 2026
-- [heroui-inc/heroui-native](https://github.com/heroui-inc/heroui-native/pull/102) · Update theme documentation to match uniwind usage · Nov 2025
-- [haydenbleasel/ultracite](https://github.com/haydenbleasel/ultracite/pull/308) · Add Roo Code editor rules support · Oct 2025
-<!-- oss:end -->
+[kyziq.com](https://kyziq.com)

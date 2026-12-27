@@ -15,7 +15,7 @@ Founding Engineer at [Learnifai](https://learnifai.my), an AI workspace for Mala
 - Second-largest contributor to [sedekah-je](https://github.com/khrnchn/sedekah-je), donation QR codes for Malaysian mosques
 
 <!-- oss:start -->
-<sub><a href="https://github.com/search?q=is%3Apr%20is%3Amerged%20is%3Apublic%20author%3Akyziq%20-user%3Akyziq%20-user%3Alearnifai&type=pullrequests">61 merged PRs</a> to 15 other people's repos.</sub>
+<sub><a href="https://github.com/search?q=is%3Apr%20is%3Amerged%20is%3Apublic%20author%3Akyziq%20-user%3Akyziq%20-user%3Alearnifai&type=pullrequests">63 merged PRs</a> to 17 other people's repos.</sub>
 <!-- oss:end -->
 
 ### Stack
